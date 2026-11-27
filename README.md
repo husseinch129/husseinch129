@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hussein Choucair
 
-<!--
-**husseinch129/husseinch129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Software Developer
 
-Here are some ideas to get you started:
+Passionate about building scalable, secure, and maintainable web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, REST APIs
+
+**Frontend:** React, TypeScript, JavaScript, HTML, CSS
+
+**Database:** Microsoft SQL Server
+
+**Architecture:** Clean Architecture, Repository Pattern, OOP
+
+**Tools:** Git, GitHub, Visual Studio, VS Code
+
+## Projects
+
+### CoreQuarter
+
+A full-stack fitness and wellness marketplace connecting customers with fitness and wellness professionals.
+
+[View Project](https://corequarter.com)
+
+## Areas of Interest
+
+- Software Engineering
+- Backend Development
+- Full-Stack Development
+- Software Architecture
+- Database Design
+
+## Connect With Me
+
+Open to software development opportunities and professional collaborations.
